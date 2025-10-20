@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday My Love ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- LOADING -->
+        <section id="loading" class="active">
+            <div class="loading-container">
+                <div class="loading-bar-wrapper">
+                    <div class="loading-bar"></div>
+                </div>
+                <p class="loading-text">Đang chuẩn bị...</p>
+            </div>
+        </section>
+
+        <!-- INTRO -->
+        <section id="intro">
+            <h1 id="typing-text"></h1>
+            <p>Hành trình tuyệt vời đang chờ em ✨</p>
+            <button onclick="startJourney()">Bắt đầu 💌</button>
+        </section>
+
+        <!-- STAGE 1 -->
+        <section id="stage1">
+            <h2 class="memory-title">qua sen 🌸</h2>
+            <div class="memory-path-container">
+                <div class="memory-path">
+                    <svg class="path-svg" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid meet">
+                        <defs>
+                            <linearGradient id="pathGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#ff9ec5;stop-opacity:0.6" />
+                                <stop offset="50%" style="stop-color:#ffb3d9;stop-opacity:0.5" />
+                                <stop offset="100%" style="stop-color:#ffc9e3;stop-opacity:0.4" />
+                            </linearGradient>
+                        </defs>
+                        <path d="M 180 80 Q 150 200, 150 280 Q 150 400, 250 480 Q 350 560, 250 620 
+                                 M 1020 130 Q 1050 300, 1050 380 Q 1050 500, 950 580" 
+                              stroke="url(#pathGradient)" 
+                              stroke-width="4" 
+                              fill="none" 
+                              stroke-linecap="round" 
+                              stroke-dasharray="10,5"
+                              opacity="0.8"/>
+                    </svg>
+
+                    <div class="memory-checkpoint">
+                        <div class="connector-line"></div>
+                        <div class="memory-item">
+                            <img src="static/images/anh1.jpg" alt="Kỷ niệm 1">
+                            <span class="emoji-icon"></span>
+                        </div>
+                        <div class="memory-label">She's beautiful when she smiles</div>
+                    </div>
+
+                    <div class="memory-checkpoint">
+                        <div class="connector-line"></div>
+                        <div class="memory-item">
+                            <img src="static/images/anh2.jpg" alt="Kỷ niệm 2">
+                            <span class="emoji-icon"></span>
+                        </div>
+                        <div class="memory-label">Her eyes shine like stars.</div>
+                    </div>
+
+                    <div class="memory-checkpoint">
+                        <div class="connector-line"></div>
+                        <div class="memory-item">
+                            <img src="static/images/anh3.jpg" alt="Kỷ niệm 3">
+                            <span class="emoji-icon"></span>
+                        </div>
+                        <div class="memory-label">She's lovely even when she's shy.</div>
+                    </div>
+
+                    <div class="memory-checkpoint">
+                        <div class="connector-line"></div>
+                        <div class="memory-item">
+                            <img src="static/images/anh4.jpg" alt="Kỷ niệm 4">
+                            <span class="emoji-icon"></span>
+                        </div>
+                        <div class="memory-label">Her natural look is breathtaking</div>
+                    </div>
+
+                    <div class="memory-checkpoint">
+                        <div class="connector-line"></div>
+                        <div class="memory-item">
+                            <img src="static/images/anh5.jpg" alt="Kỷ niệm 5">
+                            <span class="emoji-icon"></span>
+                        </div>
+                        <div class="memory-label">She glows when she's happy</div>
+                    </div>
+
+                    <div class="memory-checkpoint">
+                        <div class="connector-line"></div>
+                        <div class="memory-item">
+                            <img src="static/images/anh6.jpg" alt="Kỷ niệm 6">
+                            <span class="emoji-icon"></span>
+                        </div>
+                        <div class="memory-label">Even in silence, she's charming</div>
+                    </div>
+                    <div class="memory-checkpoint">
+                        <div class="connector-line"></div>
+                        <div class="memory-item">
+                            <img src="static/images/anh7.jpg" alt="Kỷ niệm 6">
+                            <span class="emoji-icon"></span>
+                        </div>
+                        <div class="memory-label">She’s cute as a button</div>
+                    </div>
+                    <div class="memory-checkpoint">
+                        <div class="connector-line"></div>
+                        <div class="memory-item">
+                            <img src="static/images/anh8.jpg" alt="Kỷ niệm 6">
+                            <span class="emoji-icon"></span>
+                        </div>
+                        <div class="memory-label">Sweet as honey.</div>
+                    </div>
+                    <div class="memory-checkpoint">
+                        <div class="connector-line"></div>
+                        <div class="memory-item">
+                            <img src="static/images/anh9.jpg" alt="Kỷ niệm 6">
+                            <span class="emoji-icon"></span>
+                        </div>
+                        <div class="memory-label">My sunshine on a cloudy day</div>
+                    </div>
+                </div>
+            </div>
+            <p style="color: #c06c84; font-size: 1.1rem; margin-bottom: 30px;">
+                Hãy nhập mật mã để tiếp tục nhé 💌
+            </p>
+            <button onclick="goToStage2()">Tiếp Tục →</button>
+        </section>
+
+        <!-- STAGE 2 -->
+        <section id="stage2">
+            <div class="password-container">
+                <h2>🔐 Biệt danh của yên 1 từ</h2>
+                <input type="password" id="password-input" class="password-input" placeholder="Nhập mật mã...">
+                <button onclick="checkPassword()">Mở Khóa 💞</button>
+                <div class="password-message" id="password-message"></div>
+            </div>
+        </section>
+
+        <!-- STAGE 3 -->
+        <section id="stage3">
+            <h2 style="color: #c06c84; font-size: 2rem; margin-bottom: 30px; font-family: 'Dancing Script', cursive;">
+                🎁 Món Quà Bất Ngờ
+            </h2>
+            <div class="gift-box" onclick="openGift()">🎁</div>
+        </section>
+
+        <!-- STAGE 4 -->
+        <section id="stage4">
+            <div class="greeting-card">
+                <h2>Chúc Thùy Dung của anh 20/10 vui vẻ 💐</h2>
+                <p>🌸 💖 🎀</p>
+                <p>
+                    Chúc em luôn chăm ngoan, học giỏi,<br>
+                    Ngày càng xinh đẹp và đáng yêu hơn nhé!
+                </p>
+                <p>
+                    Mong em sắp tới đậu được ngôi trường mà mình mong muốn,<br>
+                    Con vợ của anh ngày càng míp dễ thương hơn nữa nha 😘
+                </p>
+                <button onclick="goToStage1()">Xem Lại Hành Trình</button>
+            </div>
+        </section>
+
+    </div>
+
+    <script>
+        const PASSWORD = "selina";
+        let currentStage = "loading";
+
+        function typeText(element, text, speed = 100) {
+            let index = 0;
+            element.textContent = "";
+            
+            function type() {
+                if (index < text.length) {
+                    element.textContent += text.charAt(index);
+                    index++;
+                    setTimeout(type, speed);
+                }
+            }
+            type();
+        }
+
+        window.addEventListener('load', function() {
+            // Sau 3 giây loading sẽ chuyển sang intro
+            setTimeout(() => {
+                switchStage('intro');
+                typeText(document.getElementById('typing-text'), 'Hôm Nay Là Ngày Đặc Biệt ❤️', 80);
+            }, 3000);
+            
+            createSparkles();
+            createFloatingParticles();
+        });
+
+        function startJourney() {
+            switchStage('stage1');
+            createFallingHearts();
+        }
+
+        function goToStage2() {
+            switchStage('stage2');
+        }
+
+        function goToStage1() {
+            switchStage('stage1');
+        }
+
+        function switchStage(stageName) {
+            document.getElementById(currentStage).classList.remove('active');
+            document.getElementById(stageName).classList.add('active');
+            currentStage = stageName;
+        }
+
+        function checkPassword() {
+            const input = document.getElementById('password-input');
+            const message = document.getElementById('password-message');
+            
+            if (input.value.toLowerCase() === PASSWORD.toLowerCase()) {
+                message.textContent = '✅ Chính xác! Đang mở...';
+                message.style.color = '#22c55e';
+                
+                for(let i = 0; i < 30; i++) {
+                    setTimeout(() => {
+                        const sparkle = document.createElement('div');
+                        sparkle.className = 'sparkle';
+                        sparkle.textContent = ['✨', '⭐', '💫', '🌟'][Math.floor(Math.random() * 4)];
+                        sparkle.style.left = (Math.random() * 80 + 10) + '%';
+                        sparkle.style.top = (Math.random() * 80 + 10) + '%';
+                        sparkle.style.fontSize = (Math.random() * 2 + 1.5) + 'rem';
+                        document.body.appendChild(sparkle);
+                        setTimeout(() => sparkle.remove(), 1500);
+                    }, i * 50);
+                }
+                
+                setTimeout(() => switchStage('stage3'), 1500);
+            } else {
+                message.textContent = '❌ Sai rồi, thử lại nhé 😝';
+                message.style.color = '#ff6b9d';
+                input.value = '';
+                input.style.animation = 'shake 0.5s';
+                setTimeout(() => input.style.animation = '', 500);
+            }
+        }
+
+        function openGift() {
+            const giftBox = document.querySelector('.gift-box');
+            giftBox.style.animation = 'none';
+            giftBox.style.transform = 'scale(1.5)';
+            giftBox.style.opacity = '0';
+            
+            // Tạo máy bay
+            setTimeout(() => {
+                const plane = document.createElement('div');
+                plane.className = 'airplane';
+                plane.innerHTML = '✈️';
+                document.body.appendChild(plane);
+                
+                // Sau khi máy bay bay xong, thả thư xuống
+                setTimeout(() => {
+                    createLetterPieces();
+                    plane.remove();
+                }, 4000);
+            }, 500);
+        }
+
+        function createLetterPieces() {
+            const pieces = 12; // Số mảnh thư
+            const container = document.createElement('div');
+            container.className = 'letter-pieces-container';
+            document.body.appendChild(container);
+            
+            // Tạo các mảnh thư rơi xuống
+            for(let i = 0; i < pieces; i++) {
+                setTimeout(() => {
+                    const piece = document.createElement('div');
+                    piece.className = 'letter-piece';
+                    piece.style.left = (Math.random() * 80 + 10) + '%';
+                    piece.style.top = '-100px';
+                    piece.style.animationDelay = (i * 0.1) + 's';
+                    
+                    // Màu sắc ngẫu nhiên cho mảnh thư
+                    const colors = ['#ffb3d9', '#ff9ec5', '#ffc9e3', '#ffe0f0'];
+                    piece.style.background = colors[Math.floor(Math.random() * colors.length)];
+                    
+                    container.appendChild(piece);
+                }, i * 100);
+            }
+            
+            // Sau khi tất cả mảnh rơi xuống, ghép lại
+            setTimeout(() => {
+                assembleLetterPieces(container);
+            }, pieces * 100 + 2000);
+        }
+
+        function assembleLetterPieces(container) {
+            const pieces = container.querySelectorAll('.letter-piece');
+            
+            // Tạo vị trí trung tâm để ghép
+            const centerX = window.innerWidth / 2;
+            const centerY = window.innerHeight / 2;
+            
+            pieces.forEach((piece, index) => {
+                setTimeout(() => {
+                    piece.style.animation = 'none';
+                    piece.style.transition = 'all 1s cubic-bezier(0.68, -0.55, 0.265, 1.55)';
+                    
+                    // Tính vị trí ghép theo lưới 3x4
+                    const row = Math.floor(index / 4);
+                    const col = index % 4;
+                    const pieceSize = 80;
+                    
+                    piece.style.left = (centerX - 160 + col * pieceSize) + 'px';
+                    piece.style.top = (centerY - 120 + row * pieceSize) + 'px';
+                    piece.style.transform = 'rotate(0deg) scale(1)';
+                    piece.style.opacity = '1';
+                }, index * 80);
+            });
+            
+            // Sau khi ghép xong, chuyển sang thiệp
+            setTimeout(() => {
+                container.remove();
+                
+                // Tạo hiệu ứng flash trắng
+                const flash = document.createElement('div');
+                flash.className = 'white-flash';
+                document.body.appendChild(flash);
+                
+                setTimeout(() => {
+                    flash.remove();
+                    switchStage('stage4');
+                }, 500);
+            }, pieces.length * 80 + 1200);
+        }
+
+        function createFallingHearts() {
+            setInterval(() => {
+                const heart = document.createElement('div');
+                heart.className = 'falling-heart';
+                const hearts = ['❤️', '💕', '💖', '💗', '💓', '💝'];
+                heart.textContent = hearts[Math.floor(Math.random() * hearts.length)];
+                heart.style.left = Math.random() * 100 + '%';
+                heart.style.top = '-50px';
+                heart.style.fontSize = (Math.random() * 1.5 + 1) + 'rem';
+                document.body.appendChild(heart);
+                
+                setTimeout(() => heart.remove(), 3000);
+            }, 300);
+        }
+
+        function createSparkles() {
+            setInterval(() => {
+                const sparkle = document.createElement('div');
+                sparkle.className = 'sparkle';
+                sparkle.textContent = '✨';
+                sparkle.style.left = Math.random() * 100 + '%';
+                sparkle.style.top = Math.random() * 100 + '%';
+                sparkle.style.fontSize = (Math.random() * 2 + 1) + 'rem';
+                document.body.appendChild(sparkle);
+                
+                setTimeout(() => sparkle.remove(), 1500);
+            }, 800);
+        }
+
+        function createFloatingParticles() {
+            const particles = ['💕', '💖', '💗', '💓', '💝', '🌹', '🌸'];
+            setInterval(() => {
+                const particle = document.createElement('div');
+                particle.className = 'love-particle';
+                particle.textContent = particles[Math.floor(Math.random() * particles.length)];
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.bottom = '-50px';
+                particle.style.animationDuration = (Math.random() * 10 + 10) + 's';
+                particle.style.animationDelay = Math.random() * 5 + 's';
+                document.body.appendChild(particle);
+                
+                setTimeout(() => particle.remove(), 20000);
+            }, 2000);
+        }
+
+        document.addEventListener('keypress', function(event) {
+            if (event.key === 'Enter' && currentStage === 'stage2') {
+                checkPassword();
+            }
+        });
+    </script>
+</body>
+</html>
